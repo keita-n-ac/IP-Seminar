@@ -142,7 +142,7 @@ plt.show()
 4. 白黒変換した画像に対して，``ヒストグラム均一化変数 = cv2.equalizeHist(白黒変換した画像変数)``とする
    - ``cv2.equalizeHist``はヒストグラム均一化を行う関数
    - ヒストグラム均一化変数に，ヒストグラム均一化後の画像データが代入される
-5. ``plt.imshow(ヒストグラム均一化変数)``, `plt.gray()``，``plt.show()``を使用してヒストグラムを表示する
+5. ``plt.imshow(ヒストグラム均一化変数)``, ``plt.gray()``，``plt.show()``を使用してヒストグラムを表示する
 
 - ヒストグラム均一化に適用する入力画像（soya-gray.jpeg）
 <img src="./soya-gray.jpeg" width="50%">
